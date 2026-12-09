@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520"><rect width="100%" height="100%" fill="white"/><text x="450" y="42" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#17365D">Doanh thu theo danh mục</text><g font-family="Arial" font-size="17" fill="#263238"><text x="198" y="162" text-anchor="end">Điện tử</text><text x="198" y="282" text-anchor="end">Phụ kiện</text><text x="198" y="402" text-anchor="end">Linh kiện</text></g><g fill="#2F75B5"><rect x="210" y="125" width="571" height="52" rx="6"/><rect x="210" y="245" width="54" height="52" rx="6"/><rect x="210" y="365" width="31" height="52" rx="6"/></g><g font-family="Arial" font-size="15"><text x="790" y="158">2,839.3</text><text x="273" y="278">267.4</text><text x="250" y="398">152.1</text></g><text x="530" y="485" text-anchor="middle" font-family="Arial" font-size="14" fill="#657786">Triệu VNĐ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="590" viewBox="0 0 1050 590">
+<rect width="100%" height="100%" fill="white"/>
+<text x="525" y="47" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" text-anchor="middle" font-weight="bold" fill="#203c60">Doanh thu theo danh mục</text>
+<text x="525" y="576" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#555">Doanh thu (triệu VNĐ)</text>
+<line x1="295" y1="90" x2="295" y2="525" stroke="#e1e6ec"/>
+<text x="295" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">0</text>
+<line x1="423" y1="90" x2="423" y2="525" stroke="#e1e6ec"/>
+<text x="423" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">7,000</text>
+<line x1="551" y1="90" x2="551" y2="525" stroke="#e1e6ec"/>
+<text x="551" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">14,000</text>
+<line x1="679" y1="90" x2="679" y2="525" stroke="#e1e6ec"/>
+<text x="679" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">21,000</text>
+<line x1="807" y1="90" x2="807" y2="525" stroke="#e1e6ec"/>
+<text x="807" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">28,000</text>
+<line x1="935" y1="90" x2="935" y2="525" stroke="#e1e6ec"/>
+<text x="935" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">35,000</text>
+<text x="282" y="154.1625" text-anchor="end" font-size="16" font-family="DejaVu Sans,Arial">Điện tử</text>
+<rect x="295" y="105.225" width="591.7506742857144" height="76.125" fill="#287fb4"/>
+<text x="892.7506742857144" y="155.25" font-size="12" font-family="DejaVu Sans">32,361</text>
+<text x="282" y="262.9125" text-anchor="end" font-size="16" font-family="DejaVu Sans,Arial">Linh kiện</text>
+<rect x="295" y="213.975" width="352.05328457142855" height="76.125" fill="#287fb4"/>
+<text x="653.0532845714285" y="264" font-size="12" font-family="DejaVu Sans">19,253</text>
+<text x="282" y="371.6625" text-anchor="end" font-size="16" font-family="DejaVu Sans,Arial">Phụ kiện</text>
+<rect x="295" y="322.725" width="183.05106285714285" height="76.125" fill="#287fb4"/>
+<text x="484.0510628571428" y="372.75" font-size="12" font-family="DejaVu Sans">10,011</text>
+<text x="282" y="480.4125" text-anchor="end" font-size="16" font-family="DejaVu Sans,Arial">Thiết bị mạng &amp; Văn phòng</text>
+<rect x="295" y="431.475" width="41.58356114285715" height="76.125" fill="#287fb4"/>
+<text x="342.58356114285715" y="481.5" font-size="12" font-family="DejaVu Sans">2,274</text>
+</svg>
