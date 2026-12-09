@@ -1,1 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520"><rect width="100%" height="100%" fill="white"/><text x="450" y="42" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#17365D">Doanh thu theo nhân viên</text><g font-family="Arial" font-size="17" fill="#263238"><text x="198" y="116" text-anchor="end">An</text><text x="198" y="184" text-anchor="end">Chi</text><text x="198" y="252" text-anchor="end">Dũng</text><text x="198" y="320" text-anchor="end">Bình</text><text x="198" y="388" text-anchor="end">Hà</text></g><g fill="#2F75B5"><rect x="210" y="84" width="571" height="42" rx="6"/><rect x="210" y="152" width="486" height="42" rx="6"/><rect x="210" y="220" width="450" height="42" rx="6"/><rect x="210" y="288" width="356" height="42" rx="6"/><rect x="210" y="356" width="321" height="42" rx="6"/></g><g font-family="Arial" font-size="15"><text x="790" y="112">852.2</text><text x="705" y="180">725.8</text><text x="669" y="248">671.0</text><text x="575" y="316">530.5</text><text x="540" y="384">479.4</text></g><text x="530" y="475" text-anchor="middle" font-family="Arial" font-size="14" fill="#657786">Triệu VNĐ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="760" viewBox="0 0 1050 760">
+<rect width="100%" height="100%" fill="white"/>
+<text x="525" y="47" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" text-anchor="middle" font-weight="bold" fill="#203c60">Doanh thu theo nhân viên</text>
+<text x="525" y="746" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#555">Doanh thu (triệu VNĐ)</text>
+<line x1="295" y1="90" x2="295" y2="695" stroke="#e1e6ec"/>
+<text x="295" y="717" text-anchor="middle" font-size="13" font-family="DejaVu Sans">0</text>
+<line x1="423" y1="90" x2="423" y2="695" stroke="#e1e6ec"/>
+<text x="423" y="717" text-anchor="middle" font-size="13" font-family="DejaVu Sans">1,400</text>
+<line x1="551" y1="90" x2="551" y2="695" stroke="#e1e6ec"/>
+<text x="551" y="717" text-anchor="middle" font-size="13" font-family="DejaVu Sans">2,800</text>
+<line x1="679" y1="90" x2="679" y2="695" stroke="#e1e6ec"/>
+<text x="679" y="717" text-anchor="middle" font-size="13" font-family="DejaVu Sans">4,200</text>
+<line x1="807" y1="90" x2="807" y2="695" stroke="#e1e6ec"/>
+<text x="807" y="717" text-anchor="middle" font-size="13" font-family="DejaVu Sans">5,600</text>
+<line x1="935" y1="90" x2="935" y2="695" stroke="#e1e6ec"/>
+<text x="935" y="717" text-anchor="middle" font-size="13" font-family="DejaVu Sans">7,000</text>
+<text x="282" y="119.74583333333334" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Dũng</text>
+<rect x="295" y="97.05833333333334" width="518.9733485714285" height="35.291666666666664" fill="#287fb4"/>
+<text x="819.9733485714285" y="120.25" font-size="12" font-family="DejaVu Sans">5,676</text>
+<text x="282" y="170.1625" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Minh</text>
+<rect x="295" y="147.475" width="503.6785371428572" height="35.291666666666664" fill="#287fb4"/>
+<text x="804.6785371428572" y="170.66666666666666" font-size="12" font-family="DejaVu Sans">5,509</text>
+<text x="282" y="220.57916666666665" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Phương</text>
+<rect x="295" y="197.89166666666665" width="499.5356342857143" height="35.291666666666664" fill="#287fb4"/>
+<text x="800.5356342857143" y="221.08333333333331" font-size="12" font-family="DejaVu Sans">5,464</text>
+<text x="282" y="270.99583333333334" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Nam</text>
+<rect x="295" y="248.30833333333334" width="499.5284114285714" height="35.291666666666664" fill="#287fb4"/>
+<text x="800.5284114285714" y="271.5" font-size="12" font-family="DejaVu Sans">5,464</text>
+<text x="282" y="321.41249999999997" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Chi</text>
+<rect x="295" y="298.72499999999997" width="497.79858285714283" height="35.291666666666664" fill="#287fb4"/>
+<text x="798.7985828571428" y="321.91666666666663" font-size="12" font-family="DejaVu Sans">5,445</text>
+<text x="282" y="371.82916666666665" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Hà</text>
+<rect x="295" y="349.14166666666665" width="493.7698742857143" height="35.291666666666664" fill="#287fb4"/>
+<text x="794.7698742857143" y="372.3333333333333" font-size="12" font-family="DejaVu Sans">5,401</text>
+<text x="282" y="422.24583333333334" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">An</text>
+<rect x="295" y="399.55833333333334" width="492.67739428571423" height="35.291666666666664" fill="#287fb4"/>
+<text x="793.6773942857142" y="422.75" font-size="12" font-family="DejaVu Sans">5,389</text>
+<text x="282" y="472.66249999999997" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Trang</text>
+<rect x="295" y="449.97499999999997" width="481.81110857142863" height="35.291666666666664" fill="#287fb4"/>
+<text x="782.8111085714286" y="473.16666666666663" font-size="12" font-family="DejaVu Sans">5,270</text>
+<text x="282" y="523.0791666666667" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Vy</text>
+<rect x="295" y="500.39166666666665" width="478.21421714285714" height="35.291666666666664" fill="#287fb4"/>
+<text x="779.2142171428571" y="523.5833333333334" font-size="12" font-family="DejaVu Sans">5,230</text>
+<text x="282" y="573.4958333333333" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Tuấn</text>
+<rect x="295" y="550.8083333333333" width="474.30692571428574" height="35.291666666666664" fill="#287fb4"/>
+<text x="775.3069257142857" y="574" font-size="12" font-family="DejaVu Sans">5,188</text>
+<text x="282" y="623.9124999999999" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Lan</text>
+<rect x="295" y="601.2249999999999" width="452.27126857142855" height="35.291666666666664" fill="#287fb4"/>
+<text x="753.2712685714285" y="624.4166666666666" font-size="12" font-family="DejaVu Sans">4,947</text>
+<text x="282" y="674.3291666666665" text-anchor="end" font-size="13" font-family="DejaVu Sans,Arial">Hùng</text>
+<rect x="295" y="651.6416666666665" width="449.6276114285714" height="35.291666666666664" fill="#287fb4"/>
+<text x="750.6276114285714" y="674.8333333333333" font-size="12" font-family="DejaVu Sans">4,918</text>
+</svg>
