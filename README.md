@@ -1,6 +1,6 @@
 # Phân tích dữ liệu bán hàng bằng Python
 
-Dự án cá nhân thuộc nội dung **5.5 - Phân tích dữ liệu cơ bản với NumPy, Pandas và Matplotlib**.
+Dự án cá nhân thuộc học phần **5.5 – Phân tích dữ liệu cơ bản với NumPy, Pandas và Matplotlib**.
 
 **Sinh viên:** Bùi Phạm Anh Giang  
 **Lớp:** T26CQHT01-B  
@@ -9,27 +9,18 @@ Dự án cá nhân thuộc nội dung **5.5 - Phân tích dữ liệu cơ bản 
 
 ## 1. Giới thiệu
 
-Dự án xây dựng một quy trình phân tích dữ liệu bán hàng bằng Python, từ khâu đọc và tiền xử lý dữ liệu đến thống kê, tổng hợp theo nhiều chiều và trực quan hóa kết quả. Bộ dữ liệu được sử dụng cho mục đích học tập và gồm 240 đơn hàng trong 6 tháng đầu năm 2026.
+Dự án xây dựng quy trình phân tích dữ liệu bán hàng bằng Python: đọc CSV, kiểm tra và làm sạch dữ liệu, thống kê tổng quan, phân tích theo nhiều chiều và trực quan hóa bằng Matplotlib. Bộ dữ liệu mới gồm **10.000 đơn hàng** từ tháng 01 đến tháng 06/2026, phục vụ mục đích học tập, không phải doanh số thực tế của doanh nghiệp.
 
-## 2. Mục tiêu
+## 2. Công nghệ và mục tiêu
 
-- Đọc và tổ chức dữ liệu CSV bằng Pandas.
-- Kiểm tra, làm sạch và chuẩn hóa dữ liệu.
-- Tính các chỉ số thống kê bằng NumPy/Pandas.
-- Phân tích doanh thu và số lượng theo tháng, sản phẩm, danh mục, khu vực và nhân viên.
-- Trực quan hóa kết quả bằng Matplotlib.
-- Tổ chức mã nguồn và kết quả theo hướng có thể kiểm tra và tái lập.
+- **Pandas:** đọc, làm sạch, nhóm và tổng hợp dữ liệu.
+- **NumPy:** tính toán doanh thu trung bình.
+- **Matplotlib:** tạo 5 biểu đồ (PNG và SVG).
+- **Python / VS Code:** lập trình, chạy và kiểm chứng kết quả.
 
-## 3. Công nghệ sử dụng
+Chương trình phân tích doanh thu và số lượng theo tháng, sản phẩm, danh mục, khu vực và nhân viên.
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Visual Studio Code
-- GitHub
-
-## 4. Cấu trúc repository
+## 3. Cấu trúc repository
 
 ```text
 sales-data-analysis-python/
@@ -40,75 +31,77 @@ sales-data-analysis-python/
     ├── doanh_thu_theo_thang.svg
     ├── top_san_pham_doanh_thu.svg
     ├── doanh_thu_theo_danh_muc.svg
-    ├── doanh_thu_theo_khu_vuc.svg
-    └── doanh_thu_theo_nhan_vien.svg
+    └── ...
 ```
 
-## 5. Phương pháp phân tích
+Khi chạy `sales_analysis.py`, thư mục `images/` còn được tạo thêm các biểu đồ định dạng `.png` và cập nhật bản `.svg` tương ứng.
 
-Chương trình đọc dữ liệu từ `sales_data.csv`, chuyển đổi trường ngày bán sang kiểu thời gian, loại bỏ dữ liệu trùng hoặc thiếu nếu có, sau đó sử dụng `groupby()` để tổng hợp dữ liệu theo các chiều phân tích. Các bảng kết quả được sử dụng làm đầu vào cho Matplotlib để tạo biểu đồ.
+## 4. Hướng dẫn chạy
 
-## 6. Cách chạy chương trình
-
-Cài đặt các thư viện cần thiết:
+Cài đặt thư viện:
 
 ```bash
 pip install numpy pandas matplotlib
 ```
 
-Chạy chương trình:
+Chạy chương trình tại thư mục gốc của repository:
 
 ```bash
 python sales_analysis.py
 ```
 
-Sau khi thực thi, chương trình in kết quả phân tích ra Terminal và lưu các biểu đồ vào thư mục `images/`.
+Chương trình đọc `sales_data.csv`, bỏ dòng thiếu/trùng, kiểm tra `Doanh thu = Số lượng × Đơn giá`, in kết quả tổng hợp và lưu 5 biểu đồ vào `images/`. Cột ngày bán được chuyển sang dữ liệu thời gian; đường dẫn file dựa trên vị trí tệp Python nên có thể chạy từ các thư mục terminal khác nhau.
 
-## 7. Kết quả trực quan
-
-### 7.1. Doanh thu theo tháng
-![Doanh thu theo tháng](images/doanh_thu_theo_thang.svg)
-
-### 7.2. Top sản phẩm theo doanh thu
-![Top sản phẩm theo doanh thu](images/top_san_pham_doanh_thu.svg)
-
-### 7.3. Doanh thu theo danh mục
-![Doanh thu theo danh mục](images/doanh_thu_theo_danh_muc.svg)
-
-### 7.4. Doanh thu theo khu vực
-![Doanh thu theo khu vực](images/doanh_thu_theo_khu_vuc.svg)
-
-### 7.5. Doanh thu theo nhân viên
-![Doanh thu theo nhân viên](images/doanh_thu_theo_nhan_vien.svg)
-
-## 8. Kết quả chính
+## 5. Kết quả tổng quan sau khi xử lý
 
 | Chỉ số | Kết quả |
 |---|---:|
-| Tổng doanh thu | 3.258.823.000 VNĐ |
-| Tổng số lượng bán | 703 sản phẩm |
-| Tháng có doanh thu cao nhất | 04/2026 |
-| Sản phẩm có doanh thu cao nhất | Laptop |
-| Danh mục có doanh thu cao nhất | Điện tử |
-| Khu vực có doanh thu cao nhất | Miền Nam |
-| Nhân viên có doanh thu cao nhất | An |
+| Số đơn hàng | **10.000** |
+| Tổng số lượng | **23.796 sản phẩm** |
+| Tổng doanh thu | **63.898.985.000 VNĐ** |
+| Doanh thu trung bình/đơn | **6.389.898,5 VNĐ** |
+| Khoảng thời gian | **01–06/2026** |
+| Tháng doanh thu cao nhất | **01/2026 – 12.914.727.000 VNĐ** |
+| Sản phẩm doanh thu cao nhất | **MacBook – 4.292.626.000 VNĐ** |
+| Danh mục doanh thu cao nhất | **Điện tử – 32.361.365.000 VNĐ** |
+| Khu vực doanh thu cao nhất | **Miền Nam – 23.331.581.000 VNĐ** |
+| Nhân viên doanh thu cao nhất | **Dũng – 5.676.271.000 VNĐ** |
 
-## 9. Video demo và minh chứng thực nghiệm
+Số liệu được tính trực tiếp từ file CSV mới (10.000 bản ghi hợp lệ, không có bản ghi thiếu hoặc trùng hoàn toàn; 10.000 mã đơn hàng riêng biệt).
 
-Video demo được sử dụng như một minh chứng thực nghiệm cho khả năng thực thi của dự án. Nội dung video trình bày repository, dữ liệu đầu vào, mã nguồn, quá trình chạy `sales_analysis.py` trên VS Code/Terminal và các kết quả trực quan được tạo ra sau khi chương trình hoàn tất.
+## 6. Trực quan hóa kết quả
 
-**[Xem video demo dự án trên YouTube](https://youtu.be/7p1GEF54Ic8)**
+### 6.1. Doanh thu theo tháng
+![Doanh thu theo tháng](images/doanh_thu_theo_thang.svg)
 
-Việc cung cấp video cùng với mã nguồn và dữ liệu giúp người đọc có thêm cơ sở đối chiếu giữa quy trình được mô tả trong báo cáo và quá trình thực thi thực tế.
+### 6.2. Top 6 sản phẩm theo doanh thu
+![Top sản phẩm theo doanh thu](images/top_san_pham_doanh_thu.svg)
 
-## 10. Khả năng tái lập
+### 6.3. Doanh thu theo danh mục
+![Doanh thu theo danh mục](images/doanh_thu_theo_danh_muc.svg)
 
-Mã nguồn, dữ liệu đầu vào và các kết quả trực quan được tổ chức trong cùng repository. Người đọc có thể tải repository, cài đặt các thư viện cần thiết và chạy lại `sales_analysis.py` để đối chiếu kết quả. Cách tổ chức này hỗ trợ tính minh bạch và khả năng kiểm chứng của dự án.
+### 6.4. Doanh thu theo khu vực
+![Doanh thu theo khu vực](images/doanh_thu_theo_khu_vuc.svg)
 
-## 11. Hạn chế và hướng phát triển
+### 6.5. Doanh thu theo nhân viên
+![Doanh thu theo nhân viên](images/doanh_thu_theo_nhan_vien.svg)
 
-Bộ dữ liệu hiện tại là dữ liệu mô phỏng và mới bao phủ sáu tháng. Dự án có thể được phát triển bằng cách bổ sung dữ liệu thực tế, giá vốn và lợi nhuận; kết nối cơ sở dữ liệu; xây dựng dashboard; hoặc thử nghiệm dự báo doanh thu khi có đủ dữ liệu lịch sử.
+## 7. Một số nhận xét
+
+- Doanh thu tháng 01 cao nhất, trong khi tháng 03 thấp nhất (9.470.218.000 VNĐ).
+- Doanh thu danh mục Điện tử chiếm khoảng **50,64%** toàn bộ doanh thu.
+- Miền Nam có doanh thu cao nhất; Hà Nội đứng thứ hai (21.839.173.000 VNĐ).
+- Dũng đứng đầu nhóm nhân viên về doanh thu. Đây chỉ là tổng doanh thu ghi nhận theo nhân viên, chưa phải đánh giá hiệu suất sau khi điều chỉnh theo số ca hoặc số khách được phân bổ.
+
+## 8. Video demo
+
+**[Xem video demo trên YouTube](https://www.youtube.com/watch?v=7p1GEF54Ic8)**
+
+Video được cung cấp làm tài nguyên tham khảo về quá trình triển khai dự án. **Lưu ý:** dữ liệu hiện đã được mở rộng lên 10.000 đơn hàng; nếu video quay từ phiên bản cũ thì các chỉ số trong video có thể khác bộ dữ liệu hiện hành.
+
+## 9. Khả năng tái lập và hạn chế
+
+Có thể tái lập các bảng thống kê và biểu đồ bằng cách chạy mã nguồn với CSV hiện có. Bộ dữ liệu phục vụ mục đích học tập, chỉ bao phủ 6 tháng, chưa có giá vốn, lợi nhuận hoặc đặc điểm khách hàng. Hướng phát triển bao gồm dữ liệu thời gian dài hơn, dashboard tương tác, dữ liệu chi phí và mô hình dự báo khi có dữ liệu lịch sử phù hợp.
 
 ---
-
-**Lưu ý:** Dữ liệu và các kết quả trong repository được sử dụng cho mục đích học tập, không đại diện cho hoạt động kinh doanh thực tế.
+**Ghi chú:** Các con số là kết quả từ bộ dữ liệu mô phỏng trong repository, không đại diện cho hoạt động bán hàng ngoài thực tế.
