@@ -12,6 +12,8 @@ IMAGE_DIR.mkdir(parents=True, exist_ok=True)
 df = pd.read_csv(DATA_FILE)
 df["Ngày bán"] = pd.to_datetime(df["Ngày bán"])
 df = df.drop_duplicates().dropna()
+if not (df["Doanh thu"] == df["Số lượng"] * df["Đơn giá"]).all():
+    raise ValueError("Dữ liệu không nhất quán: Doanh thu khác Số lượng × Đơn giá.")
 
 # 2. Thống kê tổng quan
 tong_doanh_thu = df["Doanh thu"].sum()
@@ -19,6 +21,7 @@ tong_so_luong = df["Số lượng"].sum()
 doanh_thu_tb = np.mean(df["Doanh thu"])
 
 print("=== THỐNG KÊ TỔNG QUAN ===")
+print(f"Số đơn hàng: {len(df):,}")
 print(f"Tổng doanh thu: {tong_doanh_thu:,.0f} VNĐ")
 print(f"Tổng số lượng: {tong_so_luong} sản phẩm")
 print(f"Doanh thu trung bình/đơn: {doanh_thu_tb:,.0f} VNĐ")
@@ -80,6 +83,7 @@ plt.ylabel("Doanh thu (triệu VNĐ)")
 plt.grid(alpha=0.25)
 plt.tight_layout()
 plt.savefig(IMAGE_DIR / "doanh_thu_theo_thang.png", dpi=160)
+plt.savefig(IMAGE_DIR / "doanh_thu_theo_thang.svg")
 plt.close()
 
 # 10. Biểu đồ top sản phẩm theo doanh thu
@@ -90,6 +94,7 @@ plt.title("Top sản phẩm theo doanh thu")
 plt.xlabel("Doanh thu (triệu VNĐ)")
 plt.tight_layout()
 plt.savefig(IMAGE_DIR / "top_san_pham_doanh_thu.png", dpi=160)
+plt.savefig(IMAGE_DIR / "top_san_pham_doanh_thu.svg")
 plt.close()
 
 # 11. Biểu đồ doanh thu theo danh mục
@@ -100,6 +105,7 @@ plt.xlabel("Danh mục")
 plt.ylabel("Doanh thu (triệu VNĐ)")
 plt.tight_layout()
 plt.savefig(IMAGE_DIR / "doanh_thu_theo_danh_muc.png", dpi=160)
+plt.savefig(IMAGE_DIR / "doanh_thu_theo_danh_muc.svg")
 plt.close()
 
 # 12. Biểu đồ doanh thu theo khu vực
@@ -110,6 +116,7 @@ plt.xlabel("Khu vực")
 plt.ylabel("Doanh thu (triệu VNĐ)")
 plt.tight_layout()
 plt.savefig(IMAGE_DIR / "doanh_thu_theo_khu_vuc.png", dpi=160)
+plt.savefig(IMAGE_DIR / "doanh_thu_theo_khu_vuc.svg")
 plt.close()
 
 # 13. Biểu đồ doanh thu theo nhân viên
@@ -120,7 +127,8 @@ plt.xlabel("Nhân viên")
 plt.ylabel("Doanh thu (triệu VNĐ)")
 plt.tight_layout()
 plt.savefig(IMAGE_DIR / "doanh_thu_theo_nhan_vien.png", dpi=160)
+plt.savefig(IMAGE_DIR / "doanh_thu_theo_nhan_vien.svg")
 plt.close()
 
-print(f"\nĐã lưu 5 biểu đồ vào: {IMAGE_DIR}")
+print(f"\nĐã lưu 5 biểu đồ (PNG và SVG) vào: {IMAGE_DIR}")
 print("Chương trình chạy hoàn tất.")
