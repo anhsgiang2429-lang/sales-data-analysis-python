@@ -15,7 +15,7 @@ Dự án xây dựng quy trình phân tích dữ liệu bán hàng bằng Python
 
 - **Pandas:** đọc, làm sạch, nhóm và tổng hợp dữ liệu.
 - **NumPy:** tính toán doanh thu trung bình.
-- **Matplotlib:** tạo 5 biểu đồ (PNG và SVG).
+- **Matplotlib:** tạo 5 biểu đồ PNG.
 - **Python / VS Code:** lập trình, chạy và kiểm chứng kết quả.
 
 Chương trình phân tích doanh thu và số lượng theo tháng, sản phẩm, danh mục, khu vực và nhân viên.
@@ -34,7 +34,7 @@ sales-data-analysis-python/
     └── ...
 ```
 
-Khi chạy `sales_analysis.py`, thư mục `images/` còn được tạo thêm các biểu đồ định dạng `.png` và cập nhật bản `.svg` tương ứng.
+Khi chạy `sales_analysis.py`, chương trình tạo hoặc ghi đè **5 biểu đồ PNG** trong thư mục `images/`. Các file SVG hiện có trên GitHub là ảnh minh họa lưu từ trước, **không được tạo hoặc cập nhật bởi mã Python hiện tại**.
 
 ## 4. Hướng dẫn chạy
 
@@ -50,7 +50,7 @@ Chạy chương trình tại thư mục gốc của repository:
 python sales_analysis.py
 ```
 
-Chương trình đọc `sales_data.csv`, bỏ dòng thiếu/trùng, kiểm tra `Doanh thu = Số lượng × Đơn giá`, in kết quả tổng hợp và lưu 5 biểu đồ vào `images/`. Cột ngày bán được chuyển sang dữ liệu thời gian; đường dẫn file dựa trên vị trí tệp Python nên có thể chạy từ các thư mục terminal khác nhau.
+Chương trình đọc `sales_data.csv`, bỏ dòng thiếu/trùng, in kết quả tổng hợp và lưu 5 biểu đồ PNG vào `images/`. Cột ngày bán được chuyển sang dữ liệu thời gian; đường dẫn file dựa trên vị trí tệp Python nên có thể chạy từ các thư mục terminal khác nhau.
 
 ## 5. Kết quả tổng quan sau khi xử lý
 
