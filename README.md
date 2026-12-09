@@ -5,7 +5,7 @@ Dự án cá nhân thuộc học phần **5.5 – Phân tích dữ liệu cơ b�
 **Sinh viên:** Bùi Phạm Anh Giang  
 **Lớp:** T26CQHT01-B  
 **Trường:** Học viện Công nghệ Bưu chính Viễn thông  
-**Cố vấn học tập:** Thầy Nguyễn Quang Huy
+**Giảng viên hướng dẫn:** Thầy Nguyễn Quang Huy
 
 ## 1. Giới thiệu
 
