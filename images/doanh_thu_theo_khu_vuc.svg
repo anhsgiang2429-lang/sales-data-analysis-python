@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520"><rect width="100%" height="100%" fill="white"/><text x="450" y="42" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#17365D">Doanh thu theo khu vực</text><g font-family="Arial" font-size="17" fill="#263238"><text x="198" y="135" text-anchor="end">Miền Nam</text><text x="198" y="220" text-anchor="end">Miền Trung</text><text x="198" y="305" text-anchor="end">Miền Bắc</text><text x="198" y="390" text-anchor="end">Hà Nội</text></g><g fill="#2F75B5"><rect x="210" y="100" width="571" height="48" rx="6"/><rect x="210" y="185" width="554" height="48" rx="6"/><rect x="210" y="270" width="527" height="48" rx="6"/><rect x="210" y="355" width="380" height="48" rx="6"/></g><g font-family="Arial" font-size="15"><text x="790" y="132">915.8</text><text x="773" y="217">888.3</text><text x="746" y="302">844.9</text><text x="599" y="387">609.8</text></g><text x="530" y="475" text-anchor="middle" font-family="Arial" font-size="14" fill="#657786">Triệu VNĐ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="590" viewBox="0 0 1050 590">
+<rect width="100%" height="100%" fill="white"/>
+<text x="525" y="47" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" text-anchor="middle" font-weight="bold" fill="#203c60">Doanh thu theo khu vực</text>
+<text x="525" y="576" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#555">Doanh thu (triệu VNĐ)</text>
+<line x1="295" y1="90" x2="295" y2="525" stroke="#e1e6ec"/>
+<text x="295" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">0</text>
+<line x1="423" y1="90" x2="423" y2="525" stroke="#e1e6ec"/>
+<text x="423" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">5,200</text>
+<line x1="551" y1="90" x2="551" y2="525" stroke="#e1e6ec"/>
+<text x="551" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">10,400</text>
+<line x1="679" y1="90" x2="679" y2="525" stroke="#e1e6ec"/>
+<text x="679" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">15,600</text>
+<line x1="807" y1="90" x2="807" y2="525" stroke="#e1e6ec"/>
+<text x="807" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">20,800</text>
+<line x1="935" y1="90" x2="935" y2="525" stroke="#e1e6ec"/>
+<text x="935" y="547" text-anchor="middle" font-size="13" font-family="DejaVu Sans">26,000</text>
+<text x="282" y="154.1625" text-anchor="end" font-size="16" font-family="DejaVu Sans,Arial">Miền Nam</text>
+<rect x="295" y="105.225" width="574.31584" height="76.125" fill="#287fb4"/>
+<text x="875.31584" y="155.25" font-size="12" font-family="DejaVu Sans">23,332</text>
+<text x="282" y="262.9125" text-anchor="end" font-size="16" font-family="DejaVu Sans,Arial">Hà Nội</text>
+<rect x="295" y="213.975" width="537.579643076923" height="76.125" fill="#287fb4"/>
+<text x="838.579643076923" y="264" font-size="12" font-family="DejaVu Sans">21,839</text>
+<text x="282" y="371.6625" text-anchor="end" font-size="16" font-family="DejaVu Sans,Arial">Miền Trung</text>
+<rect x="295" y="322.725" width="268.5877661538462" height="76.125" fill="#287fb4"/>
+<text x="569.5877661538461" y="372.75" font-size="12" font-family="DejaVu Sans">10,911</text>
+<text x="282" y="480.4125" text-anchor="end" font-size="16" font-family="DejaVu Sans,Arial">Miền Bắc</text>
+<rect x="295" y="431.475" width="192.41484307692306" height="76.125" fill="#287fb4"/>
+<text x="493.41484307692303" y="481.5" font-size="12" font-family="DejaVu Sans">7,817</text>
+</svg>
